@@ -1,0 +1,16 @@
+1. Track progress as bar instead of/in addition to time
+2. New thumbs, thumb position change to left?
+3. Meta moved to separate column (maybe just OO with action/person) http://the.digitalflan.com/axQA
+4. Better refresh
+5. @mentions
+6. url linking
+7. Admin tools: handcuffs, ban track, mute user
+8. Better like/dislike
+9. Faces instead of names everywhere
+10. Rdio-styled buttons, position on album cover
+11. Search box focus/unfocus polish
+12. Playlist support for selecting tracks
+13. Expandable people column to see everyone in a grid
+14. Select face to @mention
+15. Split out play queue and most recently added queue (facet?)
+16. Improve parties landing experience
