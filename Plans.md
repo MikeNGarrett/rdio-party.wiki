@@ -5,7 +5,7 @@
 5. @mentions
 6. url linking
 7. Admin tools: handcuffs, ban track, mute user
-8. Better like/dislike
+8. Better like/dislike (reflects your choice, gives ability to remove choice)
 9. Faces instead of names everywhere
 10. Rdio-styled buttons, position on album cover
 11. Search box focus/unfocus polish
