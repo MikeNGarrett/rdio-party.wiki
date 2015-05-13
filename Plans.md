@@ -16,6 +16,7 @@
 15. Split out play queue and most recently added queue (facet?)
 16. Add party name to listening page
 17. Allow spaces in party name
+18. The camera icon makes __no__ sense for playlist creation. Add description and a different icon.
 
 #Done
 
