@@ -1,3 +1,4 @@
+#Listening page
 1. Track progress as bar instead of/in addition to time
 2. New thumbs, thumb position change to left?
 3. Meta moved to separate column (maybe just OO with action/person) http://the.digitalflan.com/axQA
@@ -13,4 +14,6 @@
 13. Expandable people column to see everyone in a grid
 14. Select face to @mention
 15. Split out play queue and most recently added queue (facet?)
-16. Improve parties landing experience
+
+#Everything else
+✔ _Improve parties landing experience_
