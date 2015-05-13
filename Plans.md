@@ -16,4 +16,5 @@
 15. Split out play queue and most recently added queue (facet?)
 
 #Done
-✔ _Improve parties landing experience_
+✔ _Improve parties landing experience_ - 5/12
+✔ _Mute/Takeover master icons_ - 5/11
