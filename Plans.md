@@ -1,4 +1,4 @@
-#Listening page
+#Enhancement Ideas
 1. Track progress as bar instead of/in addition to time
 2. New thumbs, thumb position change to left?
 3. Meta moved to separate column (maybe just OO with action/person) http://the.digitalflan.com/axQA
@@ -15,5 +15,5 @@
 14. Select face to @mention
 15. Split out play queue and most recently added queue (facet?)
 
-#Everything else
+#Done
 ✔ _Improve parties landing experience_
