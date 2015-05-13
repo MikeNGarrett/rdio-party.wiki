@@ -19,6 +19,7 @@
 18. The camera icon makes __no__ sense for playlist creation. Add description and a different icon.
 19. None of the buttons near the album do anything (except the downvote).
 20. Reduce/eliminate meta spam in chat.
+21. Author can remove their own tracks from the queue. 
 
 #Done
 
