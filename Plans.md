@@ -14,6 +14,8 @@
 13. Expandable people column to see everyone in a grid
 14. Select face to @mention
 15. Split out play queue and most recently added queue (facet?)
+16. Add party name to listening page
+17. Allow spaces in party name
 
 #Done
 
