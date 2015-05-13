@@ -18,6 +18,7 @@
 17. Allow spaces in party name
 18. The camera icon makes __no__ sense for playlist creation. Add description and a different icon.
 19. None of the buttons near the album do anything (except the downvote).
+20. Reduce/eliminate meta spam in chat.
 
 #Done
 
