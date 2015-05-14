@@ -1,5 +1,4 @@
 #Enhancement Ideas
-1. Track progress as bar instead of/in addition to time
 2. New thumbs, thumb position change to left?
 3. Meta moved to separate column (maybe just OO with action/person) http://the.digitalflan.com/axQA
 4. Better refresh
@@ -20,8 +19,11 @@
 19. None of the buttons near the album do anything (except the downvote).
 20. Reduce/eliminate meta spam in chat.
 21. Author can remove their own tracks from the queue. 
+22. Improve parties room load time... album lookup is SLOW.
 
 #Done
+
+✔ _Track progress as bar instead of/in addition to time_ - 5/13
 
 ✔ _Improve parties landing experience_ - 5/12
 
