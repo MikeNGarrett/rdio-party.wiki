@@ -20,6 +20,9 @@
 20. Reduce/eliminate meta spam in chat.
 21. Author can remove their own tracks from the queue. 
 22. Improve parties room load time... album lookup is SLOW.
+23. GIF SUPPORT!
+![](http://img.pandawhale.com/61769-zooey-deschanel-hot-lip-bite-g-BVSt.gif)
+
 
 #Done
 
