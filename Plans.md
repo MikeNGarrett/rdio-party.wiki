@@ -1,6 +1,5 @@
 #Enhancement Ideas
 2. New thumbs, thumb position change to left?
-3. Meta moved to separate column (maybe just OO with action/person) http://the.digitalflan.com/axQA
 4. Better refresh
 5. @mentions
 6. url linking
@@ -22,7 +21,7 @@
 22. Improve parties room load time... album lookup is SLOW.
 23. GIF SUPPORT!
 ![](http://img.pandawhale.com/61769-zooey-deschanel-hot-lip-bite-g-BVSt.gif)
-
+24. Find a way to reduce events in chat. 
 
 #Done
 
@@ -31,3 +30,6 @@
 ✔ _Improve parties landing experience_ - 5/12
 
 ✔ _Mute/Takeover master icons_ - 5/11
+
+#DeNIED
+✖ Meta moved to separate column (maybe just OO with action/person) http://the.digitalflan.com/axQA
