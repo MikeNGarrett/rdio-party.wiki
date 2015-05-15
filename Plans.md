@@ -2,7 +2,6 @@
 2. New thumbs, thumb position change to left?
 4. Better refresh
 5. @mentions
-6. url linking
 7. Admin tools: handcuffs, ban track, mute user
 8. Better like/dislike (reflects your choice, gives ability to remove choice)
 9. Faces instead of names everywhere
@@ -24,6 +23,8 @@
 24. Find a way to reduce events in chat. 
 
 #Done
+
+✔ _url autolinking_ - 5/14
 
 ✔ _Track progress as bar instead of/in addition to time_ - 5/13
 
