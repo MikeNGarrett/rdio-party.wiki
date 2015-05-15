@@ -1,4 +1,5 @@
 #Enhancement Ideas
+1. Loading states for parties... this is really slow right now.
 2. New thumbs, thumb position change to left?
 4. Better refresh
 5. @mentions
